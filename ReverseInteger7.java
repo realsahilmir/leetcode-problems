@@ -1,4 +1,4 @@
-public class ReverseInteger8{
+public class ReverseInteger7{
 //solution1 T.C O(d) S.C O(1)
 class Solution {
     public int reverse(int x) {
