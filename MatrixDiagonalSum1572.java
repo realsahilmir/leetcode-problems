@@ -1,0 +1,17 @@
+public class MatrixDiagonalSum1572 {
+    //solution-1 Single Loop Traversal t.c O(n) s.c O(1)
+    class Solution {
+    public int diagonalSum(int[][] mat) {
+        int sum = 0;
+        for(int i=0;i<mat.length;i++){
+            //pd
+            sum+=mat[i][i];
+            //sd
+            if(i!=mat.length-i-1){
+                sum+=mat[i][mat.length-i-1];
+            }
+        }
+        return sum;
+    }
+}
+}
